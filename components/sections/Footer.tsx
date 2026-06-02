@@ -1,6 +1,7 @@
 'use client'
 
-import { Zap, Github, Linkedin, Mail, Twitter } from 'lucide-react'
+import Image from 'next/image'
+import { Github, Mail, Instagram } from 'lucide-react'
 
 const quickLinks = [
   { label: 'About', href: '#about' },
@@ -19,10 +20,9 @@ const legalLinks = [
 ]
 
 const socials = [
-  { icon: Github, href: 'https://github.com/abhinaypradhan', label: 'GitHub' },
-  { icon: Linkedin, href: 'https://linkedin.com/in/abhinaypradhan', label: 'LinkedIn' },
-  { icon: Twitter, href: 'https://twitter.com/aaradhya_ai', label: 'Twitter' },
-  { icon: Mail, href: 'mailto:abhinay@aaradhya-ai.com', label: 'Email' },
+  { icon: Instagram, href: 'https://www.instagram.com/abhinaypradhanz?igsh=MWpnN3g3MzRnMGxxdw==', label: 'Instagram' },
+  { icon: Github, href: 'https://github.com/Abhinay977/', label: 'GitHub' },
+  { icon: Mail, href: 'mailto:abhinaypradhanz977@gmail.com', label: 'Email' },
 ]
 
 const scrollTo = (href: string) => {
@@ -37,10 +37,14 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div className="md:col-span-2">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-accent to-accent-glow flex items-center justify-center shadow-glow">
-                <Zap className="w-5 h-5 text-primary fill-current" />
-              </div>
+            <div className="flex items-center gap-3 mb-4">
+              <Image
+                src="/images/Aaradhya_Ai_Logo.png"
+                alt="AARADHYA AI Logo"
+                width={36}
+                height={36}
+                className="h-9 w-auto object-contain"
+              />
               <span className="text-xl font-bold gradient-text tracking-wide">AARADHYA AI</span>
             </div>
             <p className="text-muted-text text-sm leading-relaxed max-w-xs">
@@ -108,10 +112,10 @@ export default function Footer() {
                 Contact
               </h4>
               <a
-                href="mailto:abhinay@aaradhya-ai.com"
+                href="mailto:abhinaypradhanz977@gmail.com"
                 className="text-muted-text text-sm hover:text-accent transition-colors"
               >
-                abhinay@aaradhya-ai.com
+                abhinaypradhanz977@gmail.com
               </a>
             </div>
           </div>
@@ -125,7 +129,7 @@ export default function Footer() {
           <p className="text-muted-text text-sm">
             Built with ❤️ by{' '}
             <a
-              href="https://linkedin.com/in/abhinaypradhan"
+              href="https://www.instagram.com/abhinaypradhanz?igsh=MWpnN3g3MzRnMGxxdw=="
               target="_blank"
               rel="noopener noreferrer"
               className="text-accent hover:underline"

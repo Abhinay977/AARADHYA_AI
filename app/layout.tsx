@@ -32,7 +32,7 @@ export const metadata: Metadata = {
       'Next-generation AI assistant with voice, OCR, automation and more. Built for everyday productivity.',
     images: [
       {
-        url: '/og-image.png',
+        url: '/images/Aaradhya_Ai_Logo.png',
         width: 1200,
         height: 630,
         alt: 'AARADHYA AI — A Smarter AI Companion',
@@ -43,8 +43,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AARADHYA AI — A Smarter AI Companion For Everyday Life',
     description: 'Next-gen AI assistant with voice, OCR, automation and more.',
-    images: ['/og-image.png'],
-    creator: '@aaradhya_ai',
+    images: ['/images/Aaradhya_Ai_Logo.png'],
   },
   robots: {
     index: true,
@@ -58,7 +57,8 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: '/favicon.ico',
+    icon: '/images/Aaradhya_Ai_Logo.png',
+    apple: '/images/Aaradhya_Ai_Logo.png',
   },
 }
 

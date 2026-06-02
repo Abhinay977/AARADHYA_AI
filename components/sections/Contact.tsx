@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { Send, Linkedin, Mail, MessageSquare } from 'lucide-react'
+import { Send, Instagram, Mail, Github } from 'lucide-react'
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', message: '' })
@@ -142,23 +142,8 @@ export default function Contact() {
             <h3 className="font-bold text-white text-lg mb-5">Connect Directly</h3>
             <div className="space-y-4">
               <a
-                id="contact-linkedin-link"
-                href="https://linkedin.com/in/abhinaypradhan"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-4 p-4 rounded-xl bg-white/5 hover:bg-accent/10 border border-white/5 hover:border-accent/30 transition-all group"
-              >
-                <div className="w-10 h-10 rounded-xl bg-blue-500/20 flex items-center justify-center">
-                  <Linkedin className="w-5 h-5 text-blue-400" />
-                </div>
-                <div>
-                  <p className="font-medium text-white text-sm group-hover:text-accent transition-colors">LinkedIn</p>
-                  <p className="text-muted-text text-xs">Abhinay Pradhan</p>
-                </div>
-              </a>
-              <a
                 id="contact-email-link"
-                href="mailto:abhinay@aaradhya-ai.com"
+                href="mailto:abhinaypradhanz977@gmail.com"
                 className="flex items-center gap-4 p-4 rounded-xl bg-white/5 hover:bg-accent/10 border border-white/5 hover:border-accent/30 transition-all group"
               >
                 <div className="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center">
@@ -166,20 +151,37 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="font-medium text-white text-sm group-hover:text-accent transition-colors">Email</p>
-                  <p className="text-muted-text text-xs">abhinay@aaradhya-ai.com</p>
+                  <p className="text-muted-text text-xs">abhinaypradhanz977@gmail.com</p>
                 </div>
               </a>
               <a
-                id="contact-chat-link"
-                href="#"
+                id="contact-instagram-link"
+                href="https://www.instagram.com/abhinaypradhanz?igsh=MWpnN3g3MzRnMGxxdw=="
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-4 p-4 rounded-xl bg-white/5 hover:bg-accent/10 border border-white/5 hover:border-accent/30 transition-all group"
               >
-                <div className="w-10 h-10 rounded-xl bg-green-500/20 flex items-center justify-center">
-                  <MessageSquare className="w-5 h-5 text-green-400" />
+                <div className="w-10 h-10 rounded-xl bg-pink-500/20 flex items-center justify-center">
+                  <Instagram className="w-5 h-5 text-pink-400" />
                 </div>
                 <div>
-                  <p className="font-medium text-white text-sm group-hover:text-accent transition-colors">Community Chat</p>
-                  <p className="text-muted-text text-xs">Join our Discord</p>
+                  <p className="font-medium text-white text-sm group-hover:text-accent transition-colors">Instagram</p>
+                  <p className="text-muted-text text-xs">@abhinaypradhanz</p>
+                </div>
+              </a>
+              <a
+                id="contact-github-link"
+                href="https://github.com/Abhinay977/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 p-4 rounded-xl bg-white/5 hover:bg-accent/10 border border-white/5 hover:border-accent/30 transition-all group"
+              >
+                <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center">
+                  <Github className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <p className="font-medium text-white text-sm group-hover:text-accent transition-colors">GitHub</p>
+                  <p className="text-muted-text text-xs">Abhinay977</p>
                 </div>
               </a>
             </div>
@@ -194,7 +196,7 @@ export default function Contact() {
             </p>
             <a
               id="founder-connect-btn"
-              href="mailto:abhinay@aaradhya-ai.com?subject=Let's Connect"
+              href="mailto:abhinaypradhanz977@gmail.com?subject=Let's Connect"
               className="btn-primary inline-flex text-sm py-2.5"
             >
               Connect With Founder

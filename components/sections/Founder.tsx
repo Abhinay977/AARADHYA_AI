@@ -2,28 +2,28 @@
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
-import { Linkedin, Github, Mail } from 'lucide-react'
+import { Instagram, Github, Mail } from 'lucide-react'
 
 const socials = [
   {
-    id: 'founder-linkedin',
-    icon: Linkedin,
-    label: 'LinkedIn',
-    href: 'https://linkedin.com/in/abhinaypradhan',
-    color: 'hover:text-blue-400',
+    id: 'founder-instagram',
+    icon: Instagram,
+    label: 'Instagram',
+    href: 'https://www.instagram.com/abhinaypradhanz?igsh=MWpnN3g3MzRnMGxxdw==',
+    color: 'hover:text-pink-400',
   },
   {
     id: 'founder-github',
     icon: Github,
     label: 'GitHub',
-    href: 'https://github.com/abhinaypradhan',
+    href: 'https://github.com/Abhinay977/',
     color: 'hover:text-white',
   },
   {
     id: 'founder-email',
     icon: Mail,
     label: 'Email',
-    href: 'mailto:abhinay@aaradhya-ai.com',
+    href: 'mailto:abhinaypradhanz977@gmail.com',
     color: 'hover:text-accent',
   },
 ]
@@ -71,7 +71,7 @@ export default function Founder() {
 
         {/* Name & title */}
         <h3 className="text-2xl font-bold text-white mb-1">Abhinay Pradhan</h3>
-        <p className="text-accent font-semibold text-sm mb-6 tracking-wide">Founder &amp; Creator</p>
+        <p className="text-accent font-semibold text-sm mb-6 tracking-wide">Founder &amp; Developer</p>
 
         {/* Divider */}
         <div className="w-16 h-0.5 bg-gradient-to-r from-transparent via-accent to-transparent mx-auto mb-6" />

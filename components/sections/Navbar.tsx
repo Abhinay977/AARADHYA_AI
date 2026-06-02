@@ -2,7 +2,8 @@
 
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Zap } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
+import Image from 'next/image'
 
 const navLinks = [
   { label: 'About', href: '#about' },
@@ -43,12 +44,17 @@ export default function Navbar() {
           {/* Logo */}
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="flex items-center gap-2 group"
+            className="flex items-center gap-3 group"
             aria-label="AARADHYA AI - Go to top"
           >
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-accent to-accent-glow flex items-center justify-center shadow-glow">
-              <Zap className="w-5 h-5 text-primary fill-current" />
-            </div>
+            <Image
+              src="/images/Aaradhya_Ai_Logo.png"
+              alt="AARADHYA AI Logo"
+              width={48}
+              height={48}
+              className="h-12 w-auto object-contain"
+              priority
+            />
             <span className="text-xl font-bold gradient-text tracking-wide">AARADHYA AI</span>
           </button>
 
@@ -100,7 +106,17 @@ export default function Navbar() {
             exit={{ opacity: 0, x: '100%' }}
             transition={{ type: 'spring', damping: 25 }}
           >
-            <div className="flex flex-col items-center gap-8 mt-16">
+            {/* Mobile Logo */}
+            <div className="flex justify-center mb-6">
+              <Image
+                src="/images/Aaradhya_Ai_Logo.png"
+                alt="AARADHYA AI Logo"
+                width={40}
+                height={40}
+                className="h-10 w-auto object-contain"
+              />
+            </div>
+            <div className="flex flex-col items-center gap-8 mt-4">
               {navLinks.map((link, i) => (
                 <motion.button
                   key={link.href}
